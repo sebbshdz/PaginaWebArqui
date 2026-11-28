@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Arquitectura de Computadoras | Proyecto Final</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="#inicio" class="navbar__logo">⚙️ Arq. de Computadoras</a>
+            <button class="navbar__toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <nav class="navbar__menu" id="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#unidades">Unidades</a>
+                <a href="#practicas">Prácticas</a>
+                <a href="#tareas">Tareas</a>
+                <a href="#presentaciones">Presentaciones</a>
+                <a href="#rubrica">Rúbrica</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- INICIO -->
+            <section class="hero" id="inicio">
+                <p class="hero__tag">Proyecto Final · Ago - Dic 2026</p>
+                <h1>Arquitectura de Computadoras</h1>
+                <p class="hero__text">
+                    Página web del proyecto final de la materia. Aquí voy subiendo mis
+                    unidades, prácticas, tareas y presentaciones conforme avanza el semestre.
+                </p>
+                <p class="hero__author">
+                    Hecho por <strong>Sebastian Alejandro Hernandez Salazar</strong><br>
+                    Ing. en Sistemas Computacionales · Instituto Tecnológico de Saltillo
+                </p>
+                <div class="hero__buttons">
+                    <a class="btn btn--primary" href="#unidades">Ver unidades</a>
+                    <a class="btn btn--outline" href="https://www.saltillo.tecnm.mx" target="_blank" rel="noopener noreferrer">Portal oficial</a>
+                </div>
+            </section>
+
+            <!-- UNIDADES -->
+            <section class="section" id="unidades">
+                <h2>Unidades</h2>
+                <p class="section__sub">Los temas que vemos en la materia.</p>
+                <div class="grid grid--2">
+                    <article class="card">
+                        <span class="card__badge">Unidad 1</span>
+                        <h3>Arquitectura de Computadoras</h3>
+                        <p>Conceptos básicos, historia de las computadoras y cómo está organizado el hardware.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card__badge">Unidad 2</span>
+                        <h3>Estructura y Funcionamiento del Procesador</h3>
+                        <p>Cómo funciona la CPU, el conjunto de instrucciones y el diseño del procesador.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card__badge">Unidad 3</span>
+                        <h3>Selección de Componentes y Memoria</h3>
+                        <p>Jerarquía de memoria, caché, memoria principal, almacenamiento y ensamble.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card__badge">Unidad 4</span>
+                        <h3>Procesamiento Paralelo y E/S</h3>
+                        <p>Sistemas de E/S, buses y arquitecturas de procesadores avanzados.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- PRACTICAS -->
+            <section class="section" id="practicas">
+                <h2>Prácticas</h2>
+                <p class="section__sub">Reportes en PDF de cada práctica. Da clic para abrir.</p>
+                <div class="grid grid--2">
+                    <a class="card card--link" href="Reporte_Practica_1.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📄</span>
+                        <h3>Práctica 1 · Componentes de PC HP</h3>
+                        <p>Desarme e identificación de tarjeta madre, disipador, RAM DDR4, SSD, fuente y gabinete.</p>
+                    </a>
+                    <a class="card card--link" href="ArquiReportePractica2.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📄</span>
+                        <h3>Práctica 2 · Procesadores y Tarjetas Madre</h3>
+                        <p>Revisión de Celeron D 336, Celeron D 352 y Xeon Socket 604 en placas LANIX, RC410-M y HP.</p>
+                    </a>
+                    <a class="card card--link" href="practica-3.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📄</span>
+                        <h3>Práctica 3</h3>
+                        <p>Abrir reporte en PDF de la práctica 3.</p>
+                    </a>
+                    <a class="card card--link" href="practica-4.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📄</span>
+                        <h3>Práctica 4</h3>
+                        <p>Abrir reporte en PDF de la práctica 4.</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- TAREAS -->
+            <section class="section" id="tareas">
+                <h2>Tareas</h2>
+                <p class="section__sub">Tareas con su explicación en PDF. Da clic para abrir.</p>
+                <div class="grid grid--auto">
+                    <a class="card card--link" href="Tarea1.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📝</span>
+                        <h3>Tarea 1 · Procesadores Intel y AMD</h3>
+                        <p>20 procesadores, gamas y 6 equipos propuestos.</p>
+                    </a>
+                    <a class="card card--link" href="Tarea2.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📝</span>
+                        <h3>Tarea 2 · Memorias RAM</h3>
+                        <p>Comparativa entre DDR3, DDR4 y DDR5.</p>
+                    </a>
+                    <a class="card card--link" href="Tarea3.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📝</span>
+                        <h3>Tarea 3 · Gamas de cómputo</h3>
+                        <p>Diferencias entre gama baja, media y alta.</p>
+                    </a>
+                    <a class="card card--link" href="Tarea4.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📝</span>
+                        <h3>Tarea 4 · Diseño de equipos</h3>
+                        <p>6 equipos completos y revisión de compatibilidad.</p>
+                    </a>
+                    <a class="card card--link" href="Tarea5.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📝</span>
+                        <h3>Tarea 5 · Cotización de equipos</h3>
+                        <p>Precios en Saltillo vs. tiendas en internet.</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- PRESENTACIONES -->
+            <section class="section" id="presentaciones">
+                <h2>Presentaciones</h2>
+                <p class="section__sub">Para ver o descargar las presentaciones de cada unidad.</p>
+                <div class="grid grid--2">
+                    <a class="card card--link" href="PresentacionUnidad1.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📊</span>
+                        <h3>Presentación Unidad 1</h3>
+                        <p>Ver o descargar la presentación de la Unidad 1.</p>
+                    </a>
+                    <a class="card card--link" href="PresentacionUnidad2.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📊</span>
+                        <h3>Presentación Unidad 2</h3>
+                        <p>Ver o descargar la presentación (PDF).</p>
+                    </a>
+                    <a class="card card--link" href="PresentacionUnidad3.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📊</span>
+                        <h3>Presentación Unidad 3</h3>
+                        <p>Ver o descargar la presentación (PDF).</p>
+                    </a>
+                    <a class="card card--link" href="PresentacionUnidad4.html" target="_blank" rel="noopener noreferrer">
+                        <span class="card__icon">📊</span>
+                        <h3>Presentación Unidad 4</h3>
+                        <p>Ver o descargar la presentación interactiva.</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- RUBRICA -->
+            <section class="section" id="rubrica">
+                <h2>Rúbrica de evaluación</h2>
+                <div class="grid grid--2">
+                    <div class="card card--center">
+                        <p class="big">60%</p>
+                        <h3>Proyecto final</h3>
+                        <p>Desarrollo de la página web</p>
+                    </div>
+                    <div class="card card--center">
+                        <p class="big">40%</p>
+                        <h3>Exámenes y prácticas</h3>
+                        <p>Evaluación continua</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Contacto: <a href="mailto:L24050891@saltillo.tecnm.mx">L24050891@saltillo.tecnm.mx</a></p>
+            <p>© 2026 · Instituto Tecnológico de Saltillo</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
