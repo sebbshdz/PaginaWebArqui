@@ -12,12 +12,3 @@ menu.querySelectorAll("a").forEach(function (link) {
         menu.classList.remove("open");
     });
 });
-
-// Cambiar entre tema claro y oscuro
-const themeBtn = document.getElementById("themeBtn");
-
-themeBtn.addEventListener("click", function () {
-    document.body.classList.toggle("dark");
-    const esOscuro = document.body.classList.contains("dark");
-    themeBtn.textContent = esOscuro ? "☀️" : "🌙";
-});
