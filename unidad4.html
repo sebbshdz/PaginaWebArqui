@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Unidad 4 · Procesamiento Paralelo</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="navbar__logo">⚙️ Arq. de Computadoras</a>
+            <button class="navbar__toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <nav class="navbar__menu" id="menu">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#unidades">Unidades</a>
+                <a href="index.html#practicas">Prácticas</a>
+                <a href="index.html#tareas">Tareas</a>
+                <a href="index.html#presentaciones">Presentaciones</a>
+                <a href="index.html#rubrica">Rúbrica</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero hero--unit">
+                <p class="hero__tag">Unidad 4</p>
+                <h1>Procesamiento Paralelo</h1>
+                <p class="hero__text">Temario de la unidad con una explicación de cada punto.</p>
+            </section>
+
+            <section class="section">
+                <nav class="card temario">
+                    <h2>Temario</h2>
+                    <ul>
+                        <li class="nivel-2"><a href="#p4-1">4.1 Aspectos básicos de la computación paralela</a></li>
+                        <li class="nivel-2"><a href="#p4-2">4.2 Tipos de computación paralela</a></li>
+                        <li class="nivel-3"><a href="#p4-2-1">4.2.1 Clasificación</a></li>
+                        <li class="nivel-3"><a href="#p4-2-2">4.2.2 Arquitectura de computadores secuenciales</a></li>
+                        <li class="nivel-3"><a href="#p4-2-3">4.2.3 Organización de direcciones de memoria</a></li>
+                        <li class="nivel-2"><a href="#p4-3">4.3 Sistema de memoria compartida: multiprocesadores</a></li>
+                        <li class="nivel-3"><a href="#p4-3-1">4.3.1 Redes de interconexión dinámicas (indirectas)</a></li>
+                        <li class="nivel-4"><a href="#p-medio">Medio compartido</a></li>
+                        <li class="nivel-4"><a href="#p-conmutadas">Conmutadas</a></li>
+                        <li class="nivel-2"><a href="#p4-4">4.4 Sistema de memoria distribuida: multicomputadores</a></li>
+                        <li class="nivel-3"><a href="#p4-4-1">4.4.1 Redes de interconexión estáticas</a></li>
+                        <li class="nivel-2"><a href="#p4-5">4.5 Casos para estudio</a></li>
+                    </ul>
+                </nav>
+
+                <article class="card tema nivel-2" id="p4-1">
+                    <h2>4.1 Aspectos básicos de la computación paralela</h2>
+                    <p>Consiste en dividir un problema en partes y resolverlas al mismo tiempo para terminar más rápido.</p>
+                </article>
+                <article class="card tema nivel-2" id="p4-2">
+                    <h2>4.2 Tipos de computación paralela</h2>
+                    <p>El paralelismo puede estar en los bits, en las instrucciones, en los datos o en las tareas.</p>
+                </article>
+                <article class="card tema nivel-3" id="p4-2-1">
+                    <h3>4.2.1 Clasificación</h3>
+                    <p>La más conocida es la taxonomía de Flynn: SISD, SIMD, MISD y MIMD, según cuántas instrucciones y datos se manejan a la vez.</p>
+                </article>
+                <article class="card tema nivel-3" id="p4-2-2">
+                    <h3>4.2.2 Arquitectura de computadores secuenciales</h3>
+                    <p>Ejecutan una instrucción tras otra sobre un dato a la vez (SISD). Es el modelo clásico de Von Neumann.</p>
+                </article>
+                <article class="card tema nivel-3" id="p4-2-3">
+                    <h3>4.2.3 Organización de direcciones de memoria</h3>
+                    <p>Los procesadores pueden compartir un mismo espacio de direcciones o tener cada uno su propia memoria.</p>
+                </article>
+                <article class="card tema nivel-2" id="p4-3">
+                    <h2>4.3 Sistema de memoria compartida: multiprocesadores</h2>
+                    <p>Varios procesadores usan la misma memoria. Es más fácil de programar, pero pueden estorbarse al querer entrar al mismo tiempo.</p>
+                </article>
+                <article class="card tema nivel-3" id="p4-3-1">
+                    <h3>4.3.1 Redes de interconexión dinámicas (indirectas)</h3>
+                    <p>Las conexiones cambian según se necesite, usando elementos intermedios entre los procesadores y la memoria.</p>
+                </article>
+                <article class="card tema nivel-4" id="p-medio">
+                    <h4>Medio compartido</h4>
+                    <p>Todos se conectan al mismo canal, como un bus. Es barato, pero solo uno puede transmitir a la vez.</p>
+                </article>
+                <article class="card tema nivel-4" id="p-conmutadas">
+                    <h4>Conmutadas</h4>
+                    <p>Usan switches para armar caminos, como la red de barras cruzadas (crossbar) o las redes multietapa.</p>
+                </article>
+                <article class="card tema nivel-2" id="p4-4">
+                    <h2>4.4 Sistema de memoria distribuida: multicomputadores</h2>
+                    <p>Cada procesador tiene su propia memoria y se comunican mandándose mensajes. Permite crecer a muchos equipos.</p>
+                </article>
+                <article class="card tema nivel-3" id="p4-4-1">
+                    <h3>4.4.1 Redes de interconexión estáticas</h3>
+                    <p>Son conexiones fijas entre nodos, por ejemplo en anillo, estrella, malla, árbol o hipercubo.</p>
+                </article>
+                <article class="card tema nivel-2" id="p4-5">
+                    <h2>4.5 Casos para estudio</h2>
+                    <p>Algunos ejemplos son los procesadores multinúcleo (memoria compartida), los clústeres (memoria distribuida), las GPU (muy parecidas a SIMD) y las supercomputadoras.</p>
+                </article>
+
+                <div class="unit-nav">
+                    <a href="unidad3.html">← Unidad 3</a>
+                    <a href="index.html#unidades">Ver todas las unidades</a>
+                    <a href="index.html">Inicio →</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Contacto: <a href="mailto:L24050891@saltillo.tecnm.mx">L24050891@saltillo.tecnm.mx</a></p>
+            <p>© 2026 · Instituto Tecnológico de Saltillo</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

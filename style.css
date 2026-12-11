@@ -305,3 +305,82 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ---------- PAGINAS DE UNIDAD ---------- */
+.hero--unit {
+    padding: 56px 6vw 44px;
+}
+
+.temario ul {
+    list-style: none;
+    margin-top: 14px;
+}
+
+.temario a {
+    color: var(--text-soft);
+    text-decoration: none;
+}
+
+.temario a:hover {
+    color: var(--accent);
+}
+
+.temario .nivel-3 {
+    padding-left: 20px;
+}
+
+.temario .nivel-4 {
+    padding-left: 40px;
+}
+
+.tema {
+    margin-top: 16px;
+}
+
+.tema.nivel-2 {
+    margin-top: 36px;
+}
+
+.tema.nivel-3 {
+    margin-left: 24px;
+    border-top-width: 1px;
+}
+
+.tema.nivel-4 {
+    margin-left: 48px;
+    border-top-width: 1px;
+}
+
+.section .tema h2 {
+    font-size: 1.35rem;
+}
+
+.tema h3,
+.tema h4 {
+    margin: 0 0 6px;
+    color: var(--primary);
+}
+
+.unit-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 36px;
+}
+
+.unit-nav a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 760px) {
+    .tema.nivel-3 {
+        margin-left: 10px;
+    }
+
+    .tema.nivel-4 {
+        margin-left: 20px;
+    }
+}

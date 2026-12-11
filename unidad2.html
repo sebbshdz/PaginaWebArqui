@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Unidad 2 · Estructura y Funcionamiento de la CPU</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="navbar__logo">⚙️ Arq. de Computadoras</a>
+            <button class="navbar__toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <nav class="navbar__menu" id="menu">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#unidades">Unidades</a>
+                <a href="index.html#practicas">Prácticas</a>
+                <a href="index.html#tareas">Tareas</a>
+                <a href="index.html#presentaciones">Presentaciones</a>
+                <a href="index.html#rubrica">Rúbrica</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero hero--unit">
+                <p class="hero__tag">Unidad 2</p>
+                <h1>Estructura y Funcionamiento de la CPU</h1>
+                <p class="hero__text">Temario de la unidad con una explicación de cada punto.</p>
+            </section>
+
+            <section class="section">
+                <nav class="card temario">
+                    <h2>Temario</h2>
+                    <ul>
+                        <li class="nivel-2"><a href="#p2-1">2.1 Organización del procesador</a></li>
+                        <li class="nivel-2"><a href="#p2-2">2.2 Estructura de registros</a></li>
+                        <li class="nivel-3"><a href="#p2-2-1">2.2.1 Registros visibles para el usuario</a></li>
+                        <li class="nivel-3"><a href="#p2-2-2">2.2.2 Registros de control y de estados</a></li>
+                        <li class="nivel-3"><a href="#p2-2-3">2.2.3 Ejemplos de registros de CPU reales</a></li>
+                        <li class="nivel-2"><a href="#p2-3">2.3 El ciclo de instrucción</a></li>
+                        <li class="nivel-3"><a href="#p2-3-1">2.3.1 Ciclo Fetch-Decode-Execute</a></li>
+                        <li class="nivel-3"><a href="#p2-3-2">2.3.2 Segmentación de instrucciones</a></li>
+                        <li class="nivel-3"><a href="#p2-3-3">2.3.3 Conjunto de instrucciones. Características y funciones</a></li>
+                        <li class="nivel-3"><a href="#p2-3-4">2.3.4 Modos de direccionamiento</a></li>
+                        <li class="nivel-2"><a href="#p2-4">2.4 Casos de estudio de CPU reales</a></li>
+                    </ul>
+                </nav>
+
+                <article class="card tema nivel-2" id="p2-1">
+                    <h2>2.1 Organización del procesador</h2>
+                    <p>El procesador se forma principalmente de la unidad de control, la ALU, los registros y las conexiones internas entre ellos.</p>
+                </article>
+                <article class="card tema nivel-2" id="p2-2">
+                    <h2>2.2 Estructura de registros</h2>
+                    <p>Los registros son la memoria más rápida de la computadora y se dividen según para qué sirven.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-2-1">
+                    <h3>2.2.1 Registros visibles para el usuario</h3>
+                    <p>Son los que un programa puede usar directamente, como los de datos, direcciones y propósito general.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-2-2">
+                    <h3>2.2.2 Registros de control y de estados</h3>
+                    <p>Los usa la CPU para controlar su funcionamiento. Ejemplos: el contador de programa (PC), el registro de instrucción (IR) y las banderas.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-2-3">
+                    <h3>2.2.3 Ejemplos de registros de CPU reales</h3>
+                    <p>En x86-64 están RAX, RBX, RSP y RIP. En ARM de 64 bits están X0 a X30, además de SP y PC.</p>
+                </article>
+                <article class="card tema nivel-2" id="p2-3">
+                    <h2>2.3 El ciclo de instrucción</h2>
+                    <p>Es la serie de pasos que repite la CPU para ejecutar cada instrucción de un programa.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-3-1">
+                    <h3>2.3.1 Ciclo Fetch-Decode-Execute</h3>
+                    <p>Primero busca la instrucción en memoria (fetch), luego entiende qué pide (decode) y al final la hace (execute).</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-3-2">
+                    <h3>2.3.2 Segmentación de instrucciones</h3>
+                    <p>Los pasos de varias instrucciones se traslapan para avanzar más rápido. Los saltos y las dependencias entre datos pueden frenarla.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-3-3">
+                    <h3>2.3.3 Conjunto de instrucciones. Características y funciones</h3>
+                    <p>Es la lista de órdenes que entiende un procesador: mover datos, hacer operaciones, comparar y saltar. Puede ser de tipo CISC o RISC.</p>
+                </article>
+                <article class="card tema nivel-3" id="p2-3-4">
+                    <h3>2.3.4 Modos de direccionamiento</h3>
+                    <p>Son las formas de indicar dónde está un dato: inmediato, directo, indirecto, por registro o con desplazamiento.</p>
+                </article>
+                <article class="card tema nivel-2" id="p2-4">
+                    <h2>2.4 Casos de estudio de CPU reales</h2>
+                    <p>Intel Core y AMD Ryzen usan la arquitectura x86-64 y son comunes en PC. Los ARM, como los de celulares o los Apple M, destacan por gastar poca energía. RISC-V es una arquitectura abierta.</p>
+                </article>
+
+                <div class="unit-nav">
+                    <a href="unidad1.html">← Unidad 1</a>
+                    <a href="index.html#unidades">Ver todas las unidades</a>
+                    <a href="unidad3.html">Unidad 3 →</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Contacto: <a href="mailto:L24050891@saltillo.tecnm.mx">L24050891@saltillo.tecnm.mx</a></p>
+            <p>© 2026 · Instituto Tecnológico de Saltillo</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

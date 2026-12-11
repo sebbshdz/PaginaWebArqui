@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Unidad 1 · Arquitecturas de Cómputo</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="navbar__logo">⚙️ Arq. de Computadoras</a>
+            <button class="navbar__toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <nav class="navbar__menu" id="menu">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#unidades">Unidades</a>
+                <a href="index.html#practicas">Prácticas</a>
+                <a href="index.html#tareas">Tareas</a>
+                <a href="index.html#presentaciones">Presentaciones</a>
+                <a href="index.html#rubrica">Rúbrica</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero hero--unit">
+                <p class="hero__tag">Unidad 1</p>
+                <h1>Arquitecturas de Cómputo</h1>
+                <p class="hero__text">Temario de la unidad con una explicación de cada punto.</p>
+            </section>
+
+            <section class="section">
+                <nav class="card temario">
+                    <h2>Temario</h2>
+                    <ul>
+                        <li class="nivel-2"><a href="#p1-1">1.1 Modelos de arquitecturas de cómputo</a></li>
+                        <li class="nivel-3"><a href="#p1-1-1">1.1.1 Clásicas</a></li>
+                        <li class="nivel-3"><a href="#p1-1-2">1.1.2 Segmentadas</a></li>
+                        <li class="nivel-3"><a href="#p1-1-3">1.1.3 De multiprocesamiento</a></li>
+                        <li class="nivel-2"><a href="#p1-2">1.2 Análisis de los componentes</a></li>
+                        <li class="nivel-3"><a href="#p1-2-1">1.2.1 Arquitecturas</a></li>
+                        <li class="nivel-4"><a href="#p1-2-1-1">1.2.1.1 Unidad Central de Procesamiento</a></li>
+                        <li class="nivel-4"><a href="#p1-2-1-2">1.2.1.2 Unidad Aritmética Lógica</a></li>
+                        <li class="nivel-4"><a href="#p1-2-1-3">1.2.1.3 Registros</a></li>
+                        <li class="nivel-4"><a href="#p1-2-1-4">1.2.1.4 Buses</a></li>
+                        <li class="nivel-3"><a href="#p1-2-2">1.2.2 Memoria</a></li>
+                        <li class="nivel-4"><a href="#p1-2-2-1">1.2.2.1 Conceptos básicos del manejo de la memoria</a></li>
+                        <li class="nivel-4"><a href="#p1-2-2-2">1.2.2.2 Memoria principal</a></li>
+                        <li class="nivel-4"><a href="#p1-2-2-3">1.2.2.3 Memoria caché</a></li>
+                        <li class="nivel-3"><a href="#p1-2-3">1.2.3 Manejo de la entrada/salida</a></li>
+                        <li class="nivel-4"><a href="#p1-2-3-1">1.2.3.1 Módulos de entrada/salida</a></li>
+                        <li class="nivel-4"><a href="#p1-2-3-2">1.2.3.2 Entrada/salida programada</a></li>
+                        <li class="nivel-4"><a href="#p1-2-3-3">1.2.3.3 Entrada/salida mediante interrupciones</a></li>
+                        <li class="nivel-4"><a href="#p1-2-3-4">1.2.3.4 Acceso directo a memoria</a></li>
+                        <li class="nivel-4"><a href="#p1-2-3-5">1.2.3.5 Canales y procesadores de entrada/salida</a></li>
+                        <li class="nivel-3"><a href="#p1-2-4">1.2.4 Buses</a></li>
+                        <li class="nivel-4"><a href="#p1-2-4-1">1.2.4.1 Tipos de buses</a></li>
+                        <li class="nivel-4"><a href="#p1-2-4-2">1.2.4.2 Estructura de los buses</a></li>
+                        <li class="nivel-4"><a href="#p1-2-4-3">1.2.4.3 Jerarquías de buses</a></li>
+                        <li class="nivel-3"><a href="#p1-2-5">1.2.5 Interrupciones</a></li>
+                    </ul>
+                </nav>
+
+                <article class="card tema nivel-2" id="p1-1">
+                    <h2>1.1 Modelos de arquitecturas de cómputo</h2>
+                    <p>Son las distintas formas de organizar una computadora por dentro: cómo se conectan el procesador, la memoria y los demás componentes.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-1-1">
+                    <h3>1.1.1 Clásicas</h3>
+                    <p>Las principales son Von Neumann, donde datos e instrucciones comparten la misma memoria, y Harvard, que los guarda en memorias separadas.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-1-2">
+                    <h3>1.1.2 Segmentadas</h3>
+                    <p>Dividen cada instrucción en etapas, como una línea de ensamblaje. Mientras una instrucción se ejecuta, la siguiente ya se está leyendo.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-1-3">
+                    <h3>1.1.3 De multiprocesamiento</h3>
+                    <p>Usan dos o más procesadores o núcleos que trabajan al mismo tiempo para repartirse el trabajo.</p>
+                </article>
+                <article class="card tema nivel-2" id="p1-2">
+                    <h2>1.2 Análisis de los componentes</h2>
+                    <p>Aquí se revisa qué hace cada parte de la computadora y cómo se comunica con las demás.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-2-1">
+                    <h3>1.2.1 Arquitecturas</h3>
+                    <p>Es la manera en que están diseñados los componentes internos del procesador y cómo trabajan juntos.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-1-1">
+                    <h4>1.2.1.1 Unidad Central de Procesamiento</h4>
+                    <p>La CPU es el cerebro de la computadora: lee las instrucciones, las interpreta y las ejecuta.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-1-2">
+                    <h4>1.2.1.2 Unidad Aritmética Lógica</h4>
+                    <p>La ALU hace las operaciones matemáticas (sumar, restar) y las lógicas (comparar, AND, OR, NOT).</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-1-3">
+                    <h4>1.2.1.3 Registros</h4>
+                    <p>Son memorias muy pequeñas y muy rápidas dentro de la CPU, donde se guarda lo que se está usando en ese momento.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-1-4">
+                    <h4>1.2.1.4 Buses</h4>
+                    <p>Son los caminos por donde viaja la información entre la CPU, la memoria y los dispositivos.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-2-2">
+                    <h3>1.2.2 Memoria</h3>
+                    <p>Es donde se guardan los datos y los programas para que el procesador pueda usarlos.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-2-1">
+                    <h4>1.2.2.1 Conceptos básicos del manejo de la memoria</h4>
+                    <p>Cada espacio de memoria tiene una dirección. Con ella se puede leer o escribir un dato, y el sistema reparte la memoria entre los programas.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-2-2">
+                    <h4>1.2.2.2 Memoria principal</h4>
+                    <p>Es la RAM. Guarda los programas que están abiertos y se borra cuando se apaga la computadora.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-2-3">
+                    <h4>1.2.2.3 Memoria caché</h4>
+                    <p>Es una memoria pequeña y muy rápida que está en el procesador. Guarda lo que más se usa para no ir tantas veces a la RAM.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-2-3">
+                    <h3>1.2.3 Manejo de la entrada/salida</h3>
+                    <p>Es la forma en que la computadora se comunica con el exterior: teclado, pantalla, discos, red, etc.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-3-1">
+                    <h4>1.2.3.1 Módulos de entrada/salida</h4>
+                    <p>Son los intermediarios entre la CPU y los periféricos. Traducen señales y ajustan las diferencias de velocidad.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-3-2">
+                    <h4>1.2.3.2 Entrada/salida programada</h4>
+                    <p>La CPU controla toda la transferencia y está preguntando a cada rato si el dispositivo ya terminó. Es sencillo, pero desperdicia tiempo.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-3-3">
+                    <h4>1.2.3.3 Entrada/salida mediante interrupciones</h4>
+                    <p>La CPU sigue haciendo otras cosas y el dispositivo le avisa cuando está listo.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-3-4">
+                    <h4>1.2.3.4 Acceso directo a memoria</h4>
+                    <p>Con DMA un controlador pasa los datos entre el dispositivo y la memoria, y la CPU solo interviene al inicio y al final.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-3-5">
+                    <h4>1.2.3.5 Canales y procesadores de entrada/salida</h4>
+                    <p>Son procesadores dedicados a la entrada/salida, que quitan ese trabajo a la CPU. Se usan mucho en servidores y mainframes.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-2-4">
+                    <h3>1.2.4 Buses</h3>
+                    <p>Un bus es un conjunto de líneas compartidas que comunica los componentes del sistema.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-4-1">
+                    <h4>1.2.4.1 Tipos de buses</h4>
+                    <p>Está el bus de datos (lleva la información), el de direcciones (indica a dónde va) y el de control (dice qué hacer, como leer o escribir).</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-4-2">
+                    <h4>1.2.4.2 Estructura de los buses</h4>
+                    <p>Se define por su ancho (cuántos bits viajan a la vez), su velocidad y la forma en que se decide quién puede usarlo.</p>
+                </article>
+                <article class="card tema nivel-4" id="p1-2-4-3">
+                    <h4>1.2.4.3 Jerarquías de buses</h4>
+                    <p>Se usan varios niveles: los componentes rápidos van cerca del procesador y los lentos en buses aparte, para que no frenen a los demás.</p>
+                </article>
+                <article class="card tema nivel-3" id="p1-2-5">
+                    <h3>1.2.5 Interrupciones</h3>
+                    <p>Son señales que le piden a la CPU pausar lo que hace para atender algo importante. Al terminar, regresa a donde se quedó.</p>
+                </article>
+
+                <div class="unit-nav">
+                    <a href="index.html">← Inicio</a>
+                    <a href="index.html#unidades">Ver todas las unidades</a>
+                    <a href="unidad2.html">Unidad 2 →</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Contacto: <a href="mailto:L24050891@saltillo.tecnm.mx">L24050891@saltillo.tecnm.mx</a></p>
+            <p>© 2026 · Instituto Tecnológico de Saltillo</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
